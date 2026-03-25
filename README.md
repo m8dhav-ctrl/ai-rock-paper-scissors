@@ -1,22 +1,50 @@
-# AI-Based Rock Paper Scissors Game
+# 🧠 AI-Based Rock Paper Scissors Game
 
-## Overview
-This is a command-line Rock-Paper-Scissors game where the computer uses AI to predict the player's next move.
+## 📌 Overview
+This is a command-line Rock-Paper-Scissors game where the computer uses an AI model to predict the player's next move based on historical patterns.
 
-## Features
-- Adaptive AI using Markov Chain logic
-- Tracks player behavior
-- Predicts next move based on patterns
-- Score tracking system
-- Interactive CLI interface
+---
 
-## Technologies Used
+## 🚀 Features
+- 🎮 Interactive CLI-based gameplay
+- 🤖 AI opponent using **Markov Chain prediction**
+- 📊 Learns player behavior over time
+- 🏆 Score tracking system
+- 🔁 Multi-round (Best-of-N) gameplay
+- 🔍 Displays AI predictions in real-time
+
+---
+
+## 🧠 How the AI Works
+The AI uses a **first-order Markov model**:
+- Tracks sequences of user moves
+- Learns transition patterns (e.g., rock → paper)
+- Predicts the next move based on previous behavior
+- Selects the optimal counter move
+
+---
+
+## 🛠️ Tech Stack
 - Python
-- Collections (Counter, defaultdict)
+- Collections module (`Counter`, `defaultdict`)
 
-## How to Run
-1. Activate virtual environment
-2. Install dependencies:
-   pip install -r requirements.txt
-3. Run:
-   python main.py
+---
+
+## ▶️ How to Run
+
+```bash
+# Clone the repo
+git clone https://github.com/<your-username>/ai-rock-paper-scissors.git
+
+# Navigate into the folder
+cd ai-rock-paper-scissors
+
+# (Optional) Create virtual environment
+python -m venv venv
+venv\Scripts\activate   # Windows
+
+# Install dependencies
+pip install -r requirements.txt
+
+# Run the game
+python main.py
